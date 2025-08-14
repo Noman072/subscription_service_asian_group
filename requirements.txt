@@ -1,0 +1,36 @@
+# Django Subscription Service API - Requirements
+
+# Core Django Framework
+Django==4.2.7
+djangorestframework==3.14.0
+
+# Database
+# For PostgreSQL (uncomment if using PostgreSQL in production)
+# psycopg2-binary==2.9.7
+
+# For MySQL (uncomment if using MySQL in production)
+# mysqlclient==2.2.0
+
+# Authentication & Security
+djangorestframework-simplejwt==5.3.0
+django-cors-headers==4.3.1
+
+# Environment Variables
+python-decouple==3.8
+
+# Development & Testing
+coverage==7.3.2
+factory-boy==3.3.0
+
+# Production Server (optional)
+gunicorn==21.2.0
+whitenoise==6.6.0
+
+# API Documentation (optional)
+drf-spectacular==0.26.5
+
+# Utilities
+pytz==2023.3
+sqlparse==0.4.4
+
+# Development only (install with pip install -r requirements.txt)
